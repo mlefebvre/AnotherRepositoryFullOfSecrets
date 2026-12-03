@@ -1,0 +1,4 @@
+This is totally a legitimate API key flare_lhUMSbgvESmCTB3iieaabp9UmCuuIpnY01bOBKsQUBdGfphT2yzsmw
+
+And another one, why not:
+flare_PFVuPdqqfaeyd6VtNLuEfncatXeedpoEFhjhiVkHYnutKnpe3hERWu
